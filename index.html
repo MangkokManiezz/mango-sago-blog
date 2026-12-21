@@ -1,69 +1,245 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mangkok Manis | Mango Sago Creamy</title>
-<meta name="description" content="Mango Sago Creamy Mangkok Manis — dessert mangga segar, sagu mutiara, dan susu creamy.">
-<style>
-:root{--mango:#ffbd35;--orange:#f28b35;--cream:#fff8e9;--brown:#503321;--green:#647b45}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--brown);background:#fffdf8;line-height:1.6}
-header{background:var(--cream);position:sticky;top:0;z-index:5;border-bottom:1px solid #f3e5cb}
-.nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{display:flex;align-items:center;text-decoration:none}.logo img{width:72px;height:58px;object-fit:contain;border-radius:10px}.logo span{color:var(--orange)}
-nav a{color:var(--brown);text-decoration:none;margin-left:18px;font-weight:700;font-size:.93rem}
-.hero{max-width:1100px;margin:auto;padding:70px 22px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
-.tag{display:inline-block;background:#fff0c9;color:#99591b;padding:7px 13px;border-radius:30px;font-weight:700;font-size:.85rem}
-h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.05;margin:18px 0;color:#603b20}
-h1 span{color:var(--orange)}.hero p{font-size:1.1rem;max-width:540px}
-.btn{display:inline-block;background:var(--orange);color:white;text-decoration:none;padding:13px 22px;border-radius:30px;font-weight:800;margin-top:12px;box-shadow:0 7px 18px #f28b3540}
-.visual{background:linear-gradient(140deg,#ffe5a2,#fff4d5);border-radius:35px;padding:30px;min-height:330px;display:flex;align-items:center;justify-content:center}
-.cup{width:210px;height:260px;background:linear-gradient(to bottom,#fff7e8 0 25%,#ffd45b 26% 100%);border:7px solid #ffffffb8;border-top:15px solid #fff;border-radius:20px 20px 45px 45px;box-shadow:0 20px 30px #9b6a2540;transform:rotate(-5deg);position:relative;overflow:hidden}
-.cup:before{content:"MANGO SAGO";position:absolute;top:42%;width:100%;text-align:center;font-weight:900;color:#9b5420;font-size:1.1rem;background:#fff9e9c9;padding:10px 0}
-.cup:after{content:"🥭  🥭  🥭";position:absolute;top:10%;left:20%;font-size:1.5rem}
-section{padding:65px 22px}.inner{max-width:1000px;margin:auto}section h2{text-align:center;font-size:2.1rem;margin:0 0 12px} .sub{text-align:center;max-width:650px;margin:0 auto 35px;color:#80644d}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.feature{background:white;border:1px solid #f4e5cd;border-radius:20px;padding:25px;text-align:center;box-shadow:0 8px 20px #6b43100a}.emoji{font-size:2.3rem}.feature h3{margin:8px 0}
-.product{background:var(--cream)}.product-card{max-width:760px;margin:auto;background:white;border-radius:25px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;border:1px solid #f0dfc2}
-.product-img{min-height:220px;border-radius:20px;background:linear-gradient(#fff0c6,#ffc44c);display:flex;align-items:center;justify-content:center;font-size:5rem}
-.price{font-size:2rem;color:#d66d21;font-weight:900}.small{font-size:.9rem;color:#80644d}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:18px;background:#fff;border-radius:15px;text-align:center;border:1px solid #f4e5cd}
-.about{background:#fff4d8}.about-box{max-width:800px;margin:auto;text-align:center;background:white;padding:30px;border-radius:24px}
-footer{background:#503321;color:#fff5e4;text-align:center;padding:28px 20px}footer a{color:#ffce70}
-@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:45px}.visual{min-height:260px}.features{grid-template-columns:1fr}.product-card{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}nav a{margin-left:8px;font-size:.8rem}.nav{flex-wrap:wrap}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mango Sago Creamy Mangkok Maniezz — dessert segar, creamy, dan manis dalam satu cup.">
+  <title>Mango Sago Creamy | Mangkok Maniezz</title>
+  <style>
+    :root {
+      --cream: #fff9ed;
+      --cream-dark: #f5e8cb;
+      --orange: #f0a51b;
+      --orange-deep: #d97921;
+      --green: #66863b;
+      --green-dark: #405b27;
+      --ink: #2c3024;
+      --muted: #6c705f;
+      --white: #fff;
+      --shadow: 0 14px 35px rgba(69, 66, 38, .12);
+      --radius: 24px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: var(--ink);
+      background: var(--cream); line-height: 1.65;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 92%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 20; background: rgba(255,249,237,.94);
+      backdrop-filter: blur(12px); border-bottom: 1px solid rgba(102,134,59,.13);
+    }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:12px 0; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; color:var(--green-dark); }
+    .brand img { width:54px; height:54px; border-radius:50%; object-fit:cover; border:2px solid var(--cream-dark); }
+    .brand span { line-height:1.15; }
+    .brand small { display:block; font-size:11px; letter-spacing:1.5px; color:var(--muted); margin-top:5px; }
+    nav { display:flex; gap:24px; align-items:center; font-size:14px; font-weight:600; }
+    nav a:hover { color:var(--orange-deep); }
+    .menu-toggle { display:none; border:0; background:var(--green); color:white; padding:9px 13px; border-radius:10px; font-size:20px; }
+    .hero { padding:70px 0 60px; overflow:hidden; }
+    .hero-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:55px; align-items:center; }
+    .eyebrow { color:var(--green); font-weight:800; letter-spacing:2px; text-transform:uppercase; font-size:13px; }
+    h1 { font-size:clamp(42px,6vw,76px); line-height:1.02; letter-spacing:-2px; margin:15px 0 22px; }
+    h1 span { color:var(--orange); }
+    .hero p { max-width:560px; color:var(--muted); font-size:18px; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:28px; }
+    .btn { display:inline-flex; justify-content:center; align-items:center; padding:13px 22px; border-radius:999px; font-weight:800; transition:.2s; }
+    .btn:hover { transform:translateY(-2px); box-shadow:var(--shadow); }
+    .btn-primary { background:var(--green); color:white; }
+    .btn-secondary { border:2px solid var(--green); color:var(--green-dark); }
+    .hero-image { position:relative; }
+    .hero-image img { width:100%; height:490px; object-fit:cover; border-radius:40% 40% 25px 25px; box-shadow:var(--shadow); }
+    .price-tag { position:absolute; bottom:22px; left:-22px; background:var(--orange); color:white; padding:17px 24px; border-radius:20px; transform:rotate(-4deg); box-shadow:var(--shadow); }
+    .price-tag small { display:block; font-size:12px; }
+    .price-tag strong { font-size:30px; line-height:1.2; }
+    section { padding:72px 0; }
+    .section-head { text-align:center; max-width:720px; margin:0 auto 38px; }
+    .section-head h2 { font-size:clamp(30px,4vw,45px); line-height:1.15; margin:10px 0; }
+    .section-head p { color:var(--muted); margin:0; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+    .about-photo img { height:390px; width:100%; object-fit:cover; border-radius:var(--radius); box-shadow:var(--shadow); }
+    .about-copy h2 { font-size:36px; line-height:1.2; margin:10px 0 15px; }
+    .about-copy p { color:var(--muted); }
+    .ingredients { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .pill { background:var(--cream-dark); color:var(--green-dark); padding:8px 13px; border-radius:999px; font-size:13px; font-weight:700; }
+    .features { background:#f5edda; }
+    .feature-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .feature { background:white; border-radius:var(--radius); padding:28px; box-shadow:0 7px 20px rgba(69,66,38,.06); }
+    .feature .emoji { font-size:32px; }
+    .feature h3 { margin:12px 0 7px; color:var(--green-dark); }
+    .feature p { color:var(--muted); margin:0; }
+    .gallery-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .gallery-card { overflow:hidden; border-radius:20px; background:white; box-shadow:var(--shadow); }
+    .gallery-card img { width:100%; height:270px; object-fit:cover; transition:transform .4s; }
+    .gallery-card:hover img { transform:scale(1.04); }
+    .gallery-card figcaption { padding:15px 18px; font-weight:700; }
+    .poster-card { grid-column:span 3; display:grid; grid-template-columns:.8fr 1.2fr; align-items:center; background:#f7edda; }
+    .poster-card img { height:350px; object-fit:contain; background:#f7edda; padding:12px; }
+    .poster-card figcaption { font-size:22px; padding:25px; }
+    .process { background:var(--green-dark); color:white; }
+    .process .section-head p { color:#dce5ce; }
+    .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+    .step { border:1px solid rgba(255,255,255,.25); padding:22px; border-radius:18px; }
+    .step b { color:#f8c45d; font-size:28px; display:block; }
+    .step p { color:#e1e8d8; font-size:14px; }
+    .order { text-align:center; background:linear-gradient(135deg,#f7d986,#f2a51d); }
+    .order h2 { font-size:clamp(30px,4vw,46px); margin:0 0 12px; }
+    .order p { max-width:650px; margin:0 auto 25px; }
+    .order .btn { background:var(--green-dark); color:white; margin:6px; }
+    footer { background:#293a20; color:#eaf0df; padding:30px 0; text-align:center; font-size:14px; }
+    footer p { margin:5px; }
+    .whatsapp-float { position:fixed; right:20px; bottom:20px; z-index:30; background:#25d366; color:white; padding:14px 18px; border-radius:999px; font-weight:800; box-shadow:0 8px 25px #0002; }
+    @media (max-width:800px) {
+      .hero { padding-top:42px; }
+      .hero-grid,.about-grid { grid-template-columns:1fr; gap:30px; }
+      .hero-image { max-width:560px; margin:auto; width:100%; }
+      .hero-image img { height:390px; }
+      .price-tag { left:10px; }
+      .feature-grid { grid-template-columns:1fr; }
+      .gallery-grid { grid-template-columns:1fr 1fr; }
+      .poster-card { grid-column:span 2; grid-template-columns:1fr; }
+      .poster-card img { height:300px; }
+      .steps { grid-template-columns:1fr 1fr; }
+      nav { display:none; position:absolute; left:0; right:0; top:78px; padding:18px 5%; background:var(--cream); flex-direction:column; align-items:flex-start; box-shadow:var(--shadow); }
+      nav.open { display:flex; }
+      .menu-toggle { display:block; }
+    }
+    @media (max-width:480px) {
+      h1 { letter-spacing:-1px; }
+      .hero p { font-size:16px; }
+      .gallery-grid { grid-template-columns:1fr; }
+      .poster-card { grid-column:span 1; }
+      .gallery-card img { height:250px; }
+      .steps { grid-template-columns:1fr; }
+      .about-photo img { height:300px; }
+      .brand img { width:45px; height:45px; }
+    }
+  </style>
 </head>
 <body>
-<header><div class="nav"><a class="logo" href="#beranda" aria-label="Mangkok Maniezz beranda"><img src="logo-mangkok-maniezz.jpg" alt="Logo Mangkok Maniezz"></a><nav><a href="#produk">Produk</a><a href="#galeri">Galeri</a><a href="#keunikan">Keunggulan</a><a href="#proses">Proses</a><a href="#tentang">Tentang Kami</a></nav></div></header>
-<main>
-<section class="hero" id="beranda">
-<div><span class="tag">Dessert segar • Creamy • Manis</span><h1>Segarnya Mangga,<br><span>Lembutnya Creamy!</span></h1><p>Kenali Mango Sago Creamy dari Mangkok Manis—perpaduan mangga, sagu mutiara kenyal, dan susu lembut dalam satu cup yang bikin suasana jadi lebih manis.</p><a class="btn" href="#produk">Kenali Produk Kami ↓</a></div>
-<div class="visual" aria-label="Ilustrasi cup Mango Sago"><div class="cup"></div></div>
-</section>
-<section id="keunikan"><div class="inner"><h2>Kenapa Mango Sago Creamy?</h2><p class="sub">Dessert sederhana dengan perpaduan rasa dan tekstur yang istimewa.</p><div class="features">
-<div class="feature"><div class="emoji">🥭</div><h3>Mangga Segar</h3><p>Rasa manis dan segar dari buah mangga sebagai bahan utama.</p></div>
-<div class="feature"><div class="emoji">🥛</div><h3>Kuah Creamy</h3><p>Campuran susu yang lembut memberi sensasi creamy di setiap suapan.</p></div>
-<div class="feature"><div class="emoji">🧋</div><h3>Tekstur Seru</h3><p>Mangga lembut, sagu mutiara kenyal, jelly, dan biji selasih berpadu.</p></div>
-</div></div></section>
-<section class="product" id="produk"><div class="inner"><h2>Produk Kami</h2><p class="sub">Nikmati dessert mangga yang praktis dan cocok sebagai camilan atau hidangan penutup.</p><div class="product-card"><div class="product-img">🥭🥛</div><div><span class="tag">Mango Sago Creamy</span><h3>Manis, segar, dan creamy dalam satu cup</h3><p>Dikemas dalam cup praktis 300 ml. Lebih nikmat disajikan dingin.</p><div class="price">Rp11.000 <span class="small">/ cup</span></div><p class="small">Harga normal sesuai laporan kegiatan wirausaha.</p></div></div></div></section>
-
-<section id="galeri" class="product">
-  <div class="inner">
-    <h2>Galeri Mango Sago Creamy</h2>
-    <p class="sub">Lihat produk Mangkok Maniezz, mulai dari sajian satu cup hingga dokumentasi produk siap dinikmati.</p>
-    <div class="features">
-      <div class="feature"><img src="images/mango-sago-cup-hand.jpg" alt="Mango Sago Creamy dalam cup di tangan" style="width:100%;height:300px;object-fit:cover;border-radius:15px"><h3>Segar dalam Satu Cup</h3><p>Mango Sago Creamy dengan lapisan mangga dan kuah susu.</p></div>
-      <div class="feature"><img src="images/produk-mango-sago-banyak.jpg" alt="Produk Mango Sago Creamy dalam beberapa cup" style="width:100%;height:300px;object-fit:cover;border-radius:15px"><h3>Siap Dinikmati</h3><p>Produk dikemas praktis untuk camilan dan dessert.</p></div>
-      <div class="feature"><img src="images/mango-sago-cup-closeup.jpg" alt="Foto close up Mango Sago Creamy" style="width:100%;height:300px;object-fit:cover;border-radius:15px"><h3>Detail yang Menggugah Selera</h3><p>Perpaduan tekstur mangga, jelly, sagu, dan creamy.</p></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">
+        <img src="logo-mangkok-maniezz.jpg" alt="Logo Mangkok Maniezz">
+        <span>MANGKOK MANIEZZ<small>MANGO SAGO CREAMY</small></span>
+      </a>
+      <nav id="nav-menu">
+        <a href="#home">Beranda</a><a href="#produk">Produk</a><a href="#keunggulan">Keunggulan</a>
+        <a href="#galeri">Galeri</a><a href="#proses">Proses</a><a href="#pesan">Pemesanan</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Buka menu" onclick="document.getElementById('nav-menu').classList.toggle('open')">☰</button>
     </div>
-    <div style="max-width:600px;margin:28px auto 0;text-align:center">
-      <img src="images/poster-mango-sago.jpg" alt="Poster promosi Mango Sago by Mangkok Maniezz" style="width:100%;height:auto;border-radius:20px;box-shadow:0 10px 25px #6b43101a">
-      <p class="small">Poster promosi Mango Sago by Mangkok Maniezz.</p>
-    </div>
-  </div>
-</section>
+  </header>
 
-<section id="proses"><div class="inner"><h2>Dibuat dengan Tahapan yang Teliti</h2><p class="sub">Kami menyiapkan bahan dan mengolahnya dengan memperhatikan kebersihan agar produk siap dinikmati.</p><div class="steps"><div class="step">🥭<br><b>Siapkan Mangga</b><br><small>Cuci, kupas, dan potong</small></div><div class="step">🧋<br><b>Olah Sagu</b><br><small>Rebus hingga kenyal</small></div><div class="step">🥛<br><b>Racik Creamy</b><br><small>Campurkan bahan susu</small></div><div class="step">❄️<br><b>Kemas & Dinginkan</b><br><small>Susun dalam cup bersih</small></div></div></div></section>
-<section class="about" id="tentang"><div class="about-box"><h2>Tentang Mangkok Manis</h2><p>Mangkok Manis menghadirkan Mango Sago Creamy sebagai inovasi kuliner dalam kegiatan kewirausahaan. Produk ini dibuat untuk mengembangkan kreativitas, belajar mengelola usaha, dan menawarkan dessert yang menarik dengan harga terjangkau.</p><p><b>Produk tugas mata kuliah Kewirausahaan (KWU)</b><br>Kelompok 1 • Universitas PGRI Madiun • 2026</p></div></section>
-</main>
-<footer><b>🥭 Mangkok Manis — Mango Sago Creamy</b><br>Manisnya mangga, nikmatnya kebersamaan.<br><small>Blog produk untuk kegiatan mata kuliah KWU | Kelompok 1</small></footer>
-</body></html>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Dessert segar • Creamy • Manis</div>
+          <h1>Segarnya Mangga,<br><span>Lembutnya Creamy!</span></h1>
+          <p>Kenali Mango Sago Creamy dari Mangkok Maniezz — perpaduan mangga, sagu mutiara, jelly, dan susu lembut dalam satu cup yang menyegarkan.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#pesan">Pesan Sekarang</a>
+            <a class="btn btn-secondary" href="#galeri">Lihat Galeri</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="mango-sago-cup-hand.jpg" alt="Mango Sago Creamy dalam cup di tangan">
+          <div class="price-tag"><small>Mulai dari</small><strong>Rp11.000</strong><small>per cup</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produk">
+      <div class="container about-grid">
+        <div class="about-photo"><img src="mango-sago-cup-closeup.jpg" alt="Detail Mango Sago Creamy dengan mangga dan cream"></div>
+        <div class="about-copy">
+          <div class="eyebrow">Kenalan dengan produk kami</div>
+          <h2>Manis, segar, dan creamy di setiap suapan</h2>
+          <p>Mango Sago Creamy adalah dessert berbahan dasar mangga dengan tekstur lembut dan kombinasi isian yang menyenangkan. Cocok untuk camilan, pencuci mulut, atau teman bersantai.</p>
+          <div class="ingredients">
+            <span class="pill">Mangga</span><span class="pill">Sagu mutiara</span><span class="pill">Jelly mangga</span>
+            <span class="pill">Susu creamy</span><span class="pill">Biji selasih</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="keunggulan">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Kenapa Mango Sago?</div>
+          <h2>Kesegaran yang bikin ingin lagi</h2>
+          <p>Dessert praktis dengan rasa dan tekstur yang berpadu dalam satu cup.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature"><div class="emoji">🥭</div><h3>Rasa Mangga</h3><p>Rasa buah mangga yang manis dan segar menjadi ciri utama produk kami.</p></article>
+          <article class="feature"><div class="emoji">🥛</div><h3>Tekstur Creamy</h3><p>Kuah susu lembut berpadu dengan potongan buah dan aneka isian.</p></article>
+          <article class="feature"><div class="emoji">🥡</div><h3>Praktis dalam Cup</h3><p>Kemasan cup memudahkan produk dibawa, disimpan, dan dinikmati.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Lihat lebih dekat</div>
+          <h2>Galeri Mango Sago Creamy</h2>
+          <p>Dokumentasi produk Mangkok Maniezz, dari sajian satu cup hingga produk siap dinikmati.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card"><img src="mango-sago-cup-hand.jpg" alt="Mango Sago Creamy dalam cup di tangan" loading="lazy"><figcaption>Segar dalam Satu Cup</figcaption></figure>
+          <figure class="gallery-card"><img src="mango-sago-cup-closeup.jpg" alt="Foto close up Mango Sago Creamy" loading="lazy"><figcaption>Detail yang Menggugah Selera</figcaption></figure>
+          <figure class="gallery-card"><img src="produk-mango-sago-banyak.jpg" alt="Mango Sago Creamy dalam beberapa cup" loading="lazy"><figcaption>Siap Dinikmati Bersama</figcaption></figure>
+          <figure class="gallery-card poster-card"><img src="poster-mango-sago.jpg" alt="Poster promosi Mango Sago by Mangkok Maniezz" loading="lazy"><figcaption><div class="eyebrow">Promo Mangkok Maniezz</div><h3>Mango Sago Creamy</h3><p>Fresh, creamy, and perfectly sweet.</p><strong>Rp11.000 / cup</strong></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="proses">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Dibuat dengan perhatian</div>
+          <h2>Proses sederhana, sajian istimewa</h2>
+          <p>Gambaran tahapan pembuatan Mango Sago Creamy.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><b>01</b><h3>Persiapan bahan</h3><p>Menyiapkan mangga, sagu mutiara, jelly, biji selasih, dan bahan susu.</p></div>
+          <div class="step"><b>02</b><h3>Pengolahan</h3><p>Mengolah bahan dan menyiapkan campuran creamy serta isian dessert.</p></div>
+          <div class="step"><b>03</b><h3>Penyusunan cup</h3><p>Memadukan lapisan mangga dan creamy dengan isian secara rapi.</p></div>
+          <div class="step"><b>04</b><h3>Siap dinikmati</h3><p>Produk dikemas dalam cup dan disimpan dingin sebelum disajikan.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order" id="pesan">
+      <div class="container">
+        <div class="eyebrow">Yuk, coba kesegarannya!</div>
+        <h2>Mango Sago Creamy Rp11.000</h2>
+        <p>Hubungi kami untuk informasi produk dan pemesanan. Pilih kontak yang ingin kamu hubungi melalui WhatsApp.</p>
+        <a class="btn" href="https://wa.me/6285607820715?text=Halo%20Avriza%2C%20saya%20ingin%20pesan%20Mango%20Sago%20Creamy" target="_blank" rel="noopener">Pesan ke Avriza</a>
+        <a class="btn" href="https://wa.me/6289523655633?text=Halo%20Aziz%2C%20saya%20ingin%20pesan%20Mango%20Sago%20Creamy" target="_blank" rel="noopener">Pesan ke Aziz</a>
+        <a class="btn" href="https://wa.me/6281331681639?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Mango%20Sago%20Creamy" target="_blank" rel="noopener">Kontak Person: +62 813-3168-1639</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Mangkok Maniezz</strong> | Mango Sago Creamy</p>
+    <p>Fresh, creamy, and perfectly sweet.</p>
+    <p>Kontak Person: <a href="https://wa.me/6281331681639" target="_blank" rel="noopener">+62 813-3168-1639</a></p>
+    <p>© <span id="year"></span> Mangkok Maniezz — Blog Produk KWU</p>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/6285607820715?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Mango%20Sago%20Creamy" target="_blank" rel="noopener">WhatsApp</a>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll("#nav-menu a").forEach(link => {
+      link.addEventListener("click", () => document.getElementById("nav-menu").classList.remove("open"));
+    });
+  </script>
+</body>
+</html>
