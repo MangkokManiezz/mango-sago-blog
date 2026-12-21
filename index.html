@@ -10,7 +10,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--brown);background:#fffdf8;line-height:1.6}
 header{background:var(--cream);position:sticky;top:0;z-index:5;border-bottom:1px solid #f3e5cb}
 .nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{font-weight:900;font-size:1.25rem;color:#9b5420}.logo span{color:var(--orange)}
+.logo{display:flex;align-items:center;text-decoration:none}.logo img{width:72px;height:58px;object-fit:contain;border-radius:10px}.logo span{color:var(--orange)}
 nav a{color:var(--brown);text-decoration:none;margin-left:18px;font-weight:700;font-size:.93rem}
 .hero{max-width:1100px;margin:auto;padding:70px 22px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
 .tag{display:inline-block;background:#fff0c9;color:#99591b;padding:7px 13px;border-radius:30px;font-weight:700;font-size:.85rem}
@@ -33,9 +33,9 @@ footer{background:#503321;color:#fff5e4;text-align:center;padding:28px 20px}foot
 </style>
 </head>
 <body>
-<header><div class="nav"><div class="logo">🥭 Mangkok <span>Manis</span></div><nav><a href="#produk">Produk</a><a href="#keunikan">Keunggulan</a><a href="#proses">Proses</a><a href="#tentang">Tentang Kami</a></nav></div></header>
+<header><div class="nav"><a class="logo" href="#beranda" aria-label="Mangkok Maniezz beranda"><img src="images/logo-mangkok-maniezz.jpg" alt="Logo Mangkok Maniezz"></a><nav><a href="#produk">Produk</a><a href="#keunikan">Keunggulan</a><a href="#proses">Proses</a><a href="#tentang">Tentang Kami</a></nav></div></header>
 <main>
-<section class="hero">
+<section class="hero" id="beranda">
 <div><span class="tag">Dessert segar • Creamy • Manis</span><h1>Segarnya Mangga,<br><span>Lembutnya Creamy!</span></h1><p>Kenali Mango Sago Creamy dari Mangkok Manis—perpaduan mangga, sagu mutiara kenyal, dan susu lembut dalam satu cup yang bikin suasana jadi lebih manis.</p><a class="btn" href="#produk">Kenali Produk Kami ↓</a></div>
 <div class="visual" aria-label="Ilustrasi cup Mango Sago"><div class="cup"></div></div>
 </section>
